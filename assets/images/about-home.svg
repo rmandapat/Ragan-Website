@@ -1,0 +1,31 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of connected technology systems">
+  <rect width="600" height="500" rx="16" fill="#0F4C5C"/>
+  <circle cx="470" cy="90" r="120" fill="#13586A" opacity="0.6"/>
+  <circle cx="90" cy="430" r="140" fill="#0B3A45" opacity="0.6"/>
+
+  <g stroke="#2A7A82" stroke-width="1.4" opacity="0.55">
+    <line x1="150" y1="160" x2="300" y2="120"/>
+    <line x1="300" y1="120" x2="450" y2="180"/>
+    <line x1="150" y1="160" x2="220" y2="300"/>
+    <line x1="300" y1="120" x2="300" y2="280"/>
+    <line x1="450" y1="180" x2="380" y2="320"/>
+    <line x1="220" y1="300" x2="300" y2="280"/>
+    <line x1="300" y1="280" x2="380" y2="320"/>
+    <line x1="220" y1="300" x2="180" y2="400"/>
+    <line x1="380" y1="320" x2="420" y2="400"/>
+    <line x1="300" y1="280" x2="300" y2="400"/>
+  </g>
+
+  <circle cx="300" cy="120" r="22" fill="#4FD9C7"/>
+  <circle cx="150" cy="160" r="16" fill="#F0A94E"/>
+  <circle cx="450" cy="180" r="16" fill="#F0A94E"/>
+  <circle cx="220" cy="300" r="14" fill="#FFFFFF"/>
+  <circle cx="300" cy="280" r="18" fill="#4FD9C7"/>
+  <circle cx="380" cy="320" r="14" fill="#FFFFFF"/>
+  <circle cx="180" cy="400" r="12" fill="#2A7A82"/>
+  <circle cx="420" cy="400" r="12" fill="#2A7A82"/>
+  <circle cx="300" cy="400" r="12" fill="#2A7A82"/>
+
+  <rect x="40" y="40" width="120" height="36" rx="18" fill="#FFFFFF" opacity="0.08"/>
+  <rect x="430" y="420" width="140" height="36" rx="18" fill="#FFFFFF" opacity="0.08"/>
+</svg>

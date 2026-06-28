@@ -1,0 +1,21 @@
+# ============================================================
+# JOB POSTINGS — edit this file to add, change, or remove jobs.
+#
+# Rules:
+#  - Each job starts with a line "### " followed by the job title.
+#  - Then fill in the fields below it (keep the labels as-is).
+#  - Separate each job from the next with a blank line.
+#  - Lines starting with # are comments and are ignored.
+#  - To remove a job, just delete its whole block.
+#  - To add a new job, copy an existing block below and edit it.
+#  - If you delete every job block, the page will automatically
+#    show a friendly "no open positions" message instead.
+# ============================================================
+
+### MuleSoft Developer
+Type: Full-time
+Location: Remote / Hybrid
+Posted: 2025-12-03
+Qualification: 2+ years of hands-on experience in MuleSoft and the MuleSoft Anypoint platform. Certification is preferred.
+Description: The MuleSoft Developer works with the Engagement Manager, customers, architects and partners to implement MuleSoft's AnyPoint platform in order to solve mission-critical business challenges. The individual will build and maintain integrations for multiple on premises and/or cloud systems and must be capable of understanding business requirements, working with end users, and developing and deploying the integrations.
+

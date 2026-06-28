@@ -1,0 +1,14 @@
+<svg width="600" height="380" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration representing a team collaborating">
+  <rect width="600" height="380" rx="16" fill="#0F4C5C"/>
+  <circle cx="500" cy="50" r="90" fill="#13586A" opacity="0.5"/>
+  <circle cx="60" cy="340" r="110" fill="#0B3A45" opacity="0.6"/>
+
+  <circle cx="220" cy="170" r="34" fill="#4FD9C7"/>
+  <path d="M170 250c4-32 26-50 50-50s46 18 50 50z" fill="#4FD9C7"/>
+
+  <circle cx="340" cy="190" r="28" fill="#F0A94E"/>
+  <path d="M300 252c3-26 21-40 40-40s37 14 40 40z" fill="#F0A94E"/>
+
+  <circle cx="420" cy="160" r="24" fill="#FFFFFF"/>
+  <path d="M388 215c2.5-22 17-34 32-34s29.5 12 32 34z" fill="#FFFFFF"/>
+</svg>

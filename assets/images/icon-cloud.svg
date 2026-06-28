@@ -1,0 +1,9 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cloud integration icon">
+  <circle cx="32" cy="32" r="30" fill="#E6F1EF"/>
+  <path d="M20 38a8 8 0 0 1 1-16 10 10 0 0 1 19-3 7 7 0 0 1 4 13.6V38z" fill="#0F4C5C"/>
+  <path d="M20 38a8 8 0 0 1 1-16 10 10 0 0 1 19-3 7 7 0 0 1 4 13.6V38z" fill="none" stroke="#0B3540" stroke-width="0"/>
+  <rect x="20" y="38" width="24" height="3" rx="1.5" fill="#1B8A7E"/>
+  <circle cx="26" cy="44" r="2" fill="#D9842A"/>
+  <circle cx="32" cy="44" r="2" fill="#D9842A"/>
+  <circle cx="38" cy="44" r="2" fill="#D9842A"/>
+</svg>

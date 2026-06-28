@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ragan Consulting Solutions icon">
+  <rect width="64" height="64" rx="12" fill="#BFE3F0"/>
+  <path d="M32 8l20 7.5v18c0 14.5-9.5 23-20 28.5-10.5-5.5-20-14-20-28.5v-18z" fill="#0E4C5C"/>
+  <path d="M32 8l20 7.5v18c0 14.5-9.5 23-20 28.5z" fill="#1B8A7E" opacity="0.35"/>
+  <g fill="#9FE8DD">
+    <circle cx="22" cy="30" r="5.5"/>
+    <path d="M13 49c0-9 4.7-14.5 9-14.5s9 5.5 9 14.5z"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="32" cy="24" r="6"/>
+    <path d="M22 49c0-11.5 5.5-17.5 10-17.5s10 6 10 17.5z"/>
+  </g>
+  <g fill="#4FD9C7">
+    <circle cx="42" cy="30" r="5.5"/>
+    <path d="M33 49c0-9 4.7-14.5 9-14.5s9 5.5 9 14.5z"/>
+  </g>
+</svg>

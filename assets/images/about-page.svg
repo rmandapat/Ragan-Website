@@ -1,0 +1,20 @@
+<svg width="600" height="420" viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration representing digital transformation and teamwork">
+  <rect width="600" height="420" rx="16" fill="#0F4C5C"/>
+  <circle cx="80" cy="60" r="100" fill="#13586A" opacity="0.5"/>
+  <circle cx="540" cy="380" r="130" fill="#0B3A45" opacity="0.6"/>
+
+  <rect x="120" y="140" width="100" height="140" rx="10" fill="#1B8A7E"/>
+  <rect x="250" y="100" width="100" height="180" rx="10" fill="#4FD9C7"/>
+  <rect x="380" y="160" width="100" height="120" rx="10" fill="#F0A94E"/>
+
+  <g fill="#0F4C5C">
+    <rect x="135" y="160" width="70" height="8" rx="4" opacity="0.5"/>
+    <rect x="135" y="178" width="50" height="8" rx="4" opacity="0.5"/>
+    <rect x="265" y="125" width="70" height="8" rx="4" opacity="0.5"/>
+    <rect x="265" y="143" width="55" height="8" rx="4" opacity="0.5"/>
+    <rect x="395" y="180" width="70" height="8" rx="4" opacity="0.5"/>
+  </g>
+
+  <line x1="220" y1="210" x2="250" y2="190" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
+  <line x1="350" y1="190" x2="380" y2="210" stroke="#FFFFFF" stroke-width="2" opacity="0.6"/>
+</svg>

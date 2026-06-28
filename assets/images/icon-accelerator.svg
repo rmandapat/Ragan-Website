@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solution accelerator icon">
+  <circle cx="32" cy="32" r="30" fill="#E6F1EF"/>
+  <path d="M32 14l5 11 12 1.6-9 8.4 2.4 12-10.4-6.2-10.4 6.2 2.4-12-9-8.4 12-1.6z" fill="#D9842A"/>
+  <path d="M32 14l5 11 12 1.6-9 8.4 2.4 12-10.4-6.2z" fill="#F0A94E"/>
+</svg>

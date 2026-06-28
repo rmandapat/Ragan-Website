@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Security testing icon">
+  <circle cx="32" cy="32" r="30" fill="#E6F1EF"/>
+  <path d="M32 14l14 5v11c0 10-6 16.5-14 20-8-3.5-14-10-14-20V19z" fill="#0F4C5C"/>
+  <path d="M26 32l4.5 4.5L39 27" fill="none" stroke="#4FD9C7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
